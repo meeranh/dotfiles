@@ -29,3 +29,9 @@ alias dnd "killall dunst"
 alias gp "git push"
 alias xcopy "xclip -selection clipboard"
 alias xpaste "xclip -selection clipboard -o"
+
+# Start Claude Code routed through the DeepSeek/OpenRouter endpoint.
+# Env vars apply only to this claude process.
+function deepseek
+    source /home/neo/.deepSeek.env && claude --dangerously-skip-permissions $argv
+end

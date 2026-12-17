@@ -33,3 +33,9 @@ alias xpaste "xclip -selection clipboard -o"
 # Caps Lock <-> Escape (xorgxrdp resets the keymap on each RDP connect)
 alias cap "setxkbmap -option caps:escape"
 alias uncap "setxkbmap -option ''"
+
+# Start Claude Code routed through the DeepSeek/OpenRouter endpoint.
+# Env vars apply only to this claude process.
+function deepseek
+    source /home/neo/.deepSeek.env && claude --dangerously-skip-permissions $argv
+end
